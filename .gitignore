@@ -1,0 +1,42 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build and packaging outputs
+build/
+dist/
+*.spec.bak
+
+# ColorSW generated outputs
+outputs/
+
+# Large or local experimental data
+data/
+*.npy
+*.npz
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.m4v
+*.tif
+*.tiff
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+

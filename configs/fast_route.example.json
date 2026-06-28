@@ -1,0 +1,10 @@
+{
+  "input": "E:\\colorsw\\data\\sample\\0.25c_dis_fin_nofixed_small.npy",
+  "output": "E:\\colorsw\\outputs\\demo_fast_from_config",
+  "classes": 4,
+  "batch_size": 20000,
+  "frames": 200,
+  "reverse": false,
+  "render_video": false,
+  "save_intermediates": true
+}

@@ -1,0 +1,16 @@
+{
+  "reference": "E:\\colorsw\\data\\sample\\0.25c_dis_fin_nofixed_small.npy",
+  "target": "E:\\colorsw\\data\\sample\\0.25c_dis_fin_nofixed_small.npy",
+  "output": "E:\\colorsw\\outputs\\demo_reference_smoke",
+  "classes": 4,
+  "reference_frames": 200,
+  "target_frames": 200,
+  "reference_reverse": false,
+  "target_reverse": false,
+  "pixel_batch_size": 500,
+  "max_pixels_per_class": 1000,
+  "max_state_jump": 4,
+  "transition_weight": 1.0,
+  "render_video": false,
+  "save_intermediates": true
+}

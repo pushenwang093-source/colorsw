@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "colorsw"
+version = "0.1.1"
+description = "Video color based reaction-progress mapping tools."
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "Pillow>=10.0",
+]
+
+[project.optional-dependencies]
+video = [
+  "opencv-python>=4.8",
+]
+gpu = [
+  "opencv-python>=4.8",
+]
+ui = [
+  "opencv-python>=4.8",
+  "PySide6>=6.7",
+]
+
+[project.scripts]
+colorsw-fast = "colorsw.run_fast:main"
+colorsw-reference = "colorsw.run_reference:main"
+colorsw-roi = "colorsw.make_roi:main"
+colorsw-inspect = "colorsw.inspect_fast:main"
+colorsw-export = "colorsw.export_result:main"
+colorsw = "colorsw.cli:main"
+colorsw-self-test = "colorsw.self_test:main"
+colorsw-gui = "colorsw.ui.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

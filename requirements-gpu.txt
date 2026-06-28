@@ -1,0 +1,6 @@
+-r requirements-video.txt
+# Choose the CuPy package that matches the installed CUDA version.
+# Examples:
+#   cupy-cuda12x>=13.0
+#   cupy-cuda11x>=13.0
+
